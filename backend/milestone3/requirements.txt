@@ -1,0 +1,21 @@
+# Core
+numpy
+pandas
+python-dotenv
+
+# Embeddings
+sentence-transformers
+faiss-cpu
+
+# LLM & RAG
+langchain
+langchain-openai
+openai
+
+# Web framework (for later)
+fastapi
+uvicorn
+
+# Utilities
+tqdm
+pickle5

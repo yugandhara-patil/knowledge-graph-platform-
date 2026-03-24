@@ -1,0 +1,281 @@
+AB - Other
+AK - Other
+AL - Other
+AR - Other
+AZ - Other
+Abbotsford
+Akron - Canton
+Albany, Georgia
+Albany, New York
+Albuquerque
+Alexandria
+Allentown
+Anaheim
+Anchorage
+Asheville
+Athens, Georgia
+Atlanta
+Atlantic City
+Austin
+BC - Other
+Bakersfield
+Baltimore
+Bangor
+Baton Rouge
+Biloxi - Gulfport
+Birmingham
+Bismarck
+Boise
+Boston
+Bowling Green
+Bozeman
+Branson
+Brossard
+Buffalo
+Burnaby
+CA - Other
+CO - Other
+CT - Other
+Calgary
+Cape Cod
+Carthage
+Cedar Rapids
+Charleston, South Carolina
+Charleston, West Virginia
+Charlotte
+Charlottetown
+Chattanooga
+Cheyenne
+Chicago
+Cincinnati
+Cleveland
+Colorado Springs
+Columbia, South Carolina
+Columbus, Georgia
+Columbus, Ohio
+DE - Other
+Dallas
+Dartmouth
+Dayton
+Daytona Beach
+Delta
+Denver
+Des Moines
+Detroit
+Dorval
+Dover
+Duluth
+Edmonton
+El Paso
+Elmira
+Etobicoke
+Eugene
+FL - Other
+Fargo
+Fayetteville
+Flagstaff
+Flint
+Florida's Space Coast
+Florida's Treasure Coast
+Fort Collins
+Fort Myers
+Fort Wayne
+Fredericton
+Fresno
+Ft. Lauderdale
+GA - Other
+Gainesville
+Gatineau
+Grand Junction
+Grand Rapids
+Green Bay
+Greensboro
+Greenville - Spartanburg
+Greenville, North Carolina
+HI - Other
+Hagerstown
+Halifax
+Harlingen
+Harrisburg
+Hartford
+Hawaii - Big Island
+Helena
+Hilton Head Island
+Honolulu
+Houston
+Huntsville
+IA - Other
+ID - Other
+IL - Other
+IN - Other
+Idaho Falls
+Indianapolis
+Jackson
+Jacksonville
+KS - Other
+KY - Other
+Kalamazoo
+Kanata
+Kansas City
+Kauai
+Kelowna
+Knoxville
+LA - Other
+Lafayette, Louisiana
+Lake Tahoe
+Lansing
+Las Vegas
+Levis
+Lexington
+Little Rock
+London
+Long Island
+Los Angeles
+Louisville
+Lubbock
+MA - Other
+MD - Other
+ME - Other
+MI - Other
+MN - Other
+MO - Other
+MS - Other
+MT - Other
+Macon
+Madison
+Manchester, New Hampshire
+Maple Ridge
+Maui
+Medford
+Memphis
+Miami
+Milwaukee
+Minneapolis
+Missoula
+Mobile
+Moline - Davenport
+Moncton
+Monroe
+Monterey
+Montgomery
+Montpelier
+Montreal
+Myrtle Beach
+NB - Other
+NC - Other
+ND - Other
+NE - Other
+NJ - Other
+NL - Other
+NM - Other
+NV - Other
+NY - Other
+Napa Valley
+Naples, Florida
+Nashville
+New Bedford
+New Orleans
+New Westminster
+New York City
+Newark
+Norfolk - Virginia Beach
+OH - Other
+OK - Other
+ON - Other
+OR - Other
+Oklahoma City
+Omaha
+Ontario - Inland Empire
+Orange County, California
+Orlando
+Ottawa
+PA - Other
+Palm Beaches
+Palm Springs
+Panama City
+Pensacola
+Peoria
+Philadelphia
+Phoenix
+Pittsburgh
+Portland, Maine
+Portland, Oregon
+Portsmouth
+Prince George
+Providence
+QC - Other
+Quebec City
+RI - Other
+Raleigh
+Red Deer
+Reno - Sparks
+Richmond
+Roanoke
+Rochester, Minnesota
+Rochester, New York
+Rockford
+Roswell
+SC - Other
+SD - Other
+SF Bay Area
+SK - Other
+Sacramento
+Sacramento Valley
+Salem, Oregon
+Salisbury
+Salt Lake City
+San Antonio
+San Diego
+San Luis Obispo
+Santa Barbara
+Sarasota - Bradenton
+Saskatoon
+Savannah
+Scranton
+Seattle
+Seminole
+Sherwood Park
+Shreveport
+Sioux Falls
+South Bend
+Spokane
+Springfield
+Springfield, Illinois
+St. Cloud
+St. John's
+St. Louis
+State College
+Surrey
+Syracuse
+TN - Other
+TX - Other
+Tallahassee
+Tampa
+Thunder Bay
+Toledo
+Topeka
+Toronto
+Traverse City
+Trenton
+Tucson
+Tulsa
+Tupelo
+UT - Other
+VA - Other
+VT - Other
+Vail
+Vancouver
+WA - Other
+WI - Other
+WV - Other
+WY - Other
+Washington, D.C.
+Westmount
+Wichita
+Wilmington - Cape Fear, North Carolina
+Wilmington, Delaware
+Windsor
+Winnipeg
+Winston-Salem
+Worcester
+Youngstown
